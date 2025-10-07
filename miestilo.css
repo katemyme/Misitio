@@ -1,0 +1,16 @@
+* {
+    background: rgb(35, 39, 233);
+    color: white;
+
+}
+h1{
+    background: whitesmoke;
+    color: red;
+    font-size: 3rem;
+    text-align: center;
+}
+h1:hover{
+    background: black;
+    color: blue;
+    font-size: 4rem;
+}
